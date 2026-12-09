@@ -1,0 +1,22 @@
+file,fault_type,intensity,rows,pct_occupied_minutes_signals_differ,pct_diff_SA_TEMP,pct_diff_MA_TEMP,pct_diff_OA_TEMP,pct_diff_OA_DMPR,pct_diff_CHWC_VLV,pct_diff_ZONE_TEMP_1
+AHU_annual.csv,Fault free,NA,525540,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coi_bias_-2_annual.csv,Supply air temp sensor bias,-2 C,525540,100.0,37.8,21.9,0.0,4.8,67.6,35.0
+coi_bias_-4_annual.csv,Supply air temp sensor bias,-4 C,525540,100.0,40.0,57.6,0.0,4.7,67.9,71.9
+coi_bias_2_annual.csv,Supply air temp sensor bias,+2 C,525540,99.4,33.1,20.6,0.0,4.8,66.9,30.8
+coi_bias_4_annual.csv,Supply air temp sensor bias,+4 C,525540,100.0,33.6,24.2,0.0,4.9,68.3,35.0
+coi_leakage_010_annual.csv,Cooling coil valve leaking,10%,525540,46.7,27.6,12.5,0.0,4.8,39.9,21.4
+coi_leakage_025_annual.csv,Cooling coil valve leaking,25%,525540,46.7,27.6,12.5,0.0,4.8,39.9,21.4
+coi_leakage_040_annual.csv,Cooling coil valve leaking,40%,525540,46.7,27.6,12.5,0.0,4.8,39.9,21.4
+coi_leakage_050_annual.csv,Cooling coil valve leaking,50%,525540,46.7,27.6,12.5,0.0,4.8,39.9,21.4
+coi_stuck_010_annual.csv,Cooling coil valve stuck,at 10%,525540,99.8,88.0,62.6,0.0,3.3,99.6,74.1
+coi_stuck_025_annual.csv,Cooling coil valve stuck,at 25%,525540,98.9,93.7,59.7,0.0,4.1,98.2,73.8
+coi_stuck_050_annual.csv,Cooling coil valve stuck,at 50%,525540,97.0,89.5,16.1,0.0,4.9,94.1,34.5
+coi_stuck_075_annual.csv,Cooling coil valve stuck,at 75%,525540,100.0,98.7,23.0,0.0,5.3,99.5,39.2
+damper_stuck_010_annual.csv,Outdoor air damper stuck,at 10%,525540,52.8,23.5,49.4,0.0,39.2,44.5,23.8
+damper_stuck_025_annual.csv,Outdoor air damper stuck,at 25%,525540,99.9,23.4,62.9,0.0,99.9,46.0,22.9
+damper_stuck_075_annual.csv,Outdoor air damper stuck,at 75%,525540,98.8,48.4,91.2,0.0,93.8,66.2,33.5
+damper_stuck_100_annual_short.csv,Outdoor air damper stuck,at 100% (Apr 1 to Nov 1 only),308101,57.6,16.1,49.8,0.0,52.4,40.0,21.0
+oa_bias_-2_annual.csv,Outdoor air temp sensor bias,-2 C,525540,41.6,21.0,12.2,0.0,4.8,14.7,19.7
+oa_bias_-4_annual.csv,Outdoor air temp sensor bias,-4 C,525540,41.6,21.0,12.2,0.0,4.8,14.7,19.7
+oa_bias_2_annual.csv,Outdoor air temp sensor bias,+2 C,525540,41.6,21.0,12.2,0.0,4.8,14.7,19.7
+oa_bias_4_annual.csv,Outdoor air temp sensor bias,+4 C,525540,41.6,21.0,12.2,0.0,4.8,14.7,19.7

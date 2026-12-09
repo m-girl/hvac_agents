@@ -1,0 +1,6 @@
+file,family,windows,visible_fault_windows,pct_visible,recall_all_windows,recall_visible_windows
+coi_bias_2_annual.csv,coi_bias,4644,4629,99.7,0.12,0.119
+coi_leakage_025_annual.csv,coi_leakage,4644,2176,46.9,0.107,0.164
+coi_stuck_050_annual.csv,coi_stuck,4644,4517,97.3,0.126,0.116
+damper_stuck_025_annual.csv,damper_stuck,4644,4644,100.0,0.096,0.096
+oa_bias_2_annual.csv,oa_bias,4644,1942,41.8,0.098,0.15

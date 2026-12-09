@@ -1,0 +1,31 @@
+abbreviation,description,unit,basic_point
+SA_TEMP,AHU supply air temperature,degF,Y
+SA_TEMPSPT,AHU supply air temperature set point,degF,Y
+OA_TEMP,AHU outdoor air temperature,degF,Y
+MA_TEMP,AHU mixed air temperature,degF,Y
+RA_TEMP,AHU return air temperature,degF,Y
+SF_SPD_DM,"Supply fan status (0 off, 1 on)",-,Y
+RF_SPD_DM,"Return fan status (0 off, 1 on)",-,Y
+OA_CFM,Outdoor air volumetric flow,CFM,N
+RA_CFM,Return air volumetric flow,CFM,N
+SA_CFM,Supply air volumetric flow,CFM,N
+SF_CS,Supply fan speed control signal (0 to 1),0-1,Y
+SF_SPD,Supply fan speed position (0 to 1),0-1,N
+RF_CS,Return fan speed control signal (0 to 1),0-1,Y
+RF_SPD,Return fan speed position (0 to 1),0-1,N
+SF_WAT,Supply fan power,W,N
+RF_WAT,Return fan power,W,N
+OA_DMPR_DM,"Outdoor air damper control signal (0 closed, 1 open)",0-1,Y
+OA_DMPR,Outdoor air damper position,0-1,N
+RA_DMPR_DM,Return air damper control signal,0-1,Y
+RA_DMPR,Return air damper position,0-1,N
+CHWC_VLV_DM,Cooling coil valve control signal,0-1,Y
+CHWC_VLV,Cooling coil valve position,0-1,N
+SA_SP,Supply air duct static pressure,inH2O,Y
+SA_SPSPT,Supply air duct static pressure set point,inH2O,Y
+SYS_CTL,"Occupancy mode (1 occupied, 0 unoccupied)",-,N
+ZONE_TEMP_1,Zone 1 air temperature,degF,Y
+ZONE_TEMP_2,Zone 2 air temperature,degF,Y
+ZONE_TEMP_3,Zone 3 air temperature,degF,Y
+ZONE_TEMP_4,Zone 4 air temperature,degF,Y
+ZONE_TEMP_5,Zone 5 air temperature,degF,Y
