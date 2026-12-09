@@ -1,0 +1,9 @@
+model,threshold,labels,precision,recall,F1,false_alarm_rate,precision_at_5pct_faulty
+Isolation Forest,default (99th pct),file,0.948,0.009,0.019,0.01,0.045
+Isolation Forest,default (99th pct),visible,0.943,0.011,0.022,0.01,0.055
+Isolation Forest,tuned (q=0.9),file,0.955,0.109,0.196,0.104,0.052
+Isolation Forest,tuned (q=0.9),visible,0.948,0.121,0.215,0.104,0.058
+Autoencoder,default (99th pct),file,0.999,0.546,0.706,0.011,0.718
+Autoencoder,default (99th pct),visible,0.999,0.692,0.817,0.011,0.763
+Autoencoder,tuned (q=0.9),file,0.993,0.747,0.852,0.11,0.264
+Autoencoder,tuned (q=0.9),visible,0.992,0.916,0.952,0.11,0.305

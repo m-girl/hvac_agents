@@ -1,0 +1,6 @@
+file,family,visible_windows,recall_all_windows,recall_visible_windows,top_signals_in_error
+coi_bias_2_annual.csv,coi_bias,4629,0.894,0.895,"sa_err_mean, SA_TEMP_mean, OA_TEMP_std"
+coi_leakage_025_annual.csv,coi_leakage,2176,0.402,0.766,"vlv_err_mean, OA_TEMP_std, SF_CS_mean"
+coi_stuck_050_annual.csv,coi_stuck,4517,1.0,1.0,"vlv_err_mean, SF_CS_mean, OA_TEMP_std"
+damper_stuck_025_annual.csv,damper_stuck,4644,1.0,1.0,"oa_err_mean, OA_TEMP_std, oa_err_std"
+oa_bias_2_annual.csv,oa_bias,1942,0.438,0.736,"sa_err_mean, SA_TEMP_mean, ma_resid_std"
